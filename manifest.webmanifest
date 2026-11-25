@@ -1,0 +1,15 @@
+{
+  "name": "Акушерство и гинекология: зачёт",
+  "short_name": "Акушерство",
+  "description": "Подготовка к зачёту по биотехнике размножения: 37 вопросов, схемы, билеты, тесты, карточки",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15181b",
+  "theme_color": "#2b6b5f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
